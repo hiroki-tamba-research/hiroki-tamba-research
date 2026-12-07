@@ -2,7 +2,7 @@
 
 Independent researcher — AI evaluation infrastructure, narrative intelligence, LLM grader reliability.
 
-Member of the Coalition for Independent Technology Research (CITR). Author of the *Reproducible Grading* section in the UK AISI `inspect_ai` documentation.
+Member of the Coalition for Independent Technology Research (CITR). Author of the *Reproducible Grading* section in the UK AISI `inspect_ai` documentation. Member of the NIST NCCoE Migration to Post-Quantum Cryptography Community of Interest.
 
 ### Recent contributions
 
